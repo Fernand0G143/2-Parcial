@@ -1,0 +1,17 @@
+/* Texto.css */
+.texto-cont {
+    display: flex;
+    flex-direction: row;
+    align-items: center; /* Alineación vertical */
+    gap: 10px;           /* Espacio entre los elementos */
+    flex-grow: 1;        /* Ocupa el ancho disponible */
+}
+
+.texto1 {
+    color: white;
+    margin-right: auto;  /* Empuja el ID y el icono a la derecha */
+}
+
+.texto2 {
+    color: white;
+}

@@ -1,0 +1,10 @@
+.titulo {
+  background-color: #EB5757;
+  display: flex;
+  flex-direction: row;
+  width: 364px; /* Added 'px' unit */
+  height: 67px;
+  align-items: center;
+  padding: 0 16px; /* Adds space on the left and right */
+  border-radius: 12px 12px 0 0; /* Rounded top corners */
+}

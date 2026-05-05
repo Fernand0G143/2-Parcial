@@ -1,0 +1,17 @@
+.numero {
+  font-family: var(--font-monserrat);
+  font-size: 16px;
+  color: white;
+}
+
+
+.circulo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid white; /* Shorthand for color, width, and style */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px; /* Space between the circle and "Agenda/Topic" */
+}
